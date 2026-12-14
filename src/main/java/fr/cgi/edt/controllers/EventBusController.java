@@ -96,7 +96,17 @@ public class EventBusController extends ControllerHelper {
             case "delete-courses-subject":
                 structureId = body.getString(Field.STRUCTUREID);
                 subjectId = body.getString(Field.SUBJECTID);
-                this.courseService.deleteCoursesWithSubjectId(structureId, subjectId)
+                final String deleteFromDateParam = body.getString(Field.STARTDATE);
+                final Date deleteFromDate;
+                try {
+                    deleteFromDate = deleteFromDateParam != null ? DateHelper.parse(deleteFromDateParam) : new Date();
+                } catch (ParseException e) {
+                    message.reply(new JsonObject()
+                            .put(Field.STATUS, Field.ERROR)
+                            .put(Field.MESSAGE, e.getMessage()));
+                    return;
+                }
+                this.courseService.deleteCoursesWithSubjectId(structureId, subjectId, deleteFromDate)
                         .onFailure(e -> message.reply(new JsonObject()
                                 .put(Field.STATUS, Field.ERROR)
                                 .put(Field.MESSAGE, e.getMessage())))
