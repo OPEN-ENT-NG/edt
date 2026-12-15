@@ -42,9 +42,10 @@ public interface CourseService {
      * Delete courses with subject id
      * @param structureId structure id
      * @param subjectId subject id
+     * @param startDate courses starting from this date are deleted
      * @return future
      */
-    Future<JsonObject> deleteCoursesWithSubjectId(String structureId, String subjectId);
+    Future<JsonObject> deleteCoursesWithSubjectId(String structureId, String subjectId, Date startDate);
 
     /**
      * Get audience object from id
