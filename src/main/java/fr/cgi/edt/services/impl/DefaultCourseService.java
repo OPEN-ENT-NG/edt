@@ -345,13 +345,13 @@ public class DefaultCourseService implements CourseService {
     }
 
     @Override
-    public Future<JsonObject> deleteCoursesWithSubjectId(String structureId, String subjectId) {
+    public Future<JsonObject> deleteCoursesWithSubjectId(String structureId, String subjectId, Date startDate) {
         Promise<JsonObject> promise = Promise.promise();
 
         JsonObject matcher = new JsonObject()
                 .put(Field.STRUCTUREID, structureId)
                 .put(Field.SUBJECTID, subjectId)
-                .put(Field.STARTDATE, new JsonObject().put("$gte", DateHelper.getDateString(new Date(), DateHelper.SQL_FORMAT)));
+                .put(Field.STARTDATE, new JsonObject().put("$gte", DateHelper.getDateString(startDate, DateHelper.SQL_FORMAT)));
 
         mongoDb.delete("courses", matcher, MongoDbResult.validResultHandler(
                 FutureHelper.handlerEitherPromise(promise, String.format("[EDT@%s::deleteCoursesWithSubjectId] " +
