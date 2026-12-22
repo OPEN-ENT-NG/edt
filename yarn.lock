@@ -775,7 +775,7 @@ aws4@^1.8.0:
   resolved "https://registry.npmjs.org/aws4/-/aws4-1.13.2.tgz"
   integrity sha512-lHe62zvbTB5eEABUVi/AwVh0ZKY9rMMDhmm+eeyuuUQbQ3+J+fONVQOZyj+DdrvD4BY33uYniyRJ4UJIaSKAfw==
 
-axios@^0.15.2, axios@^0.15.3:
+axios@^0.15.3:
   version "0.15.3"
   resolved "https://registry.yarnpkg.com/axios/-/axios-0.15.3.tgz#2c9d638b2e191a08ea1d6cc988eadd6ba5bdc053"
   integrity sha512-w3/VNaraEcDri16lbemQWQGKfaFk9O0IZkzKlLeF5r6WWDv9TkcXkP+MWkRK8FbxwfozY/liI+qtvhV295t3HQ==
@@ -2580,10 +2580,10 @@ enhanced-resolve@~0.9.0:
     memory-fs "^0.2.0"
     tapable "^0.1.8"
 
-"entcore-css-lib@npm:ode-csslib@4.0.12":
+"entcore-css-lib@npm:@edifice.io/csslib@4.0.12":
   version "4.0.12"
-  resolved "https://registry.yarnpkg.com/ode-csslib/-/ode-csslib-4.0.12.tgz#6c17448cced26ccd1783a97f5c4c4d818c46818f"
-  integrity sha512-FdV5vlnI2YWkMUk8+tnrtjbRegVMqyICeMMppcKHubVJioxK4glueL+N/1NIWcFq5lYbxrQQmHHvRvvzI6apCw==
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/csslib/-/csslib-4.0.12.tgz#c5619e1588eb93e0b108087ec0311a3742c8ea07"
+  integrity sha512-BHzAMZj2R/vCFgGKV7ZPwC8N5iSc7wVrapqNBL7Jp0ffg3HlrrkYvPwMp9zlPZKGhSd/ksn4RemavjUPgncgFw==
   dependencies:
     entcore-generic-icons "git+https://github.com/opendigitaleducation/generic-icons.git#master"
 
@@ -2591,26 +2591,15 @@ enhanced-resolve@~0.9.0:
   version "1.5.1"
   resolved "git+https://github.com/opendigitaleducation/generic-icons.git#960f4af943706812f9ebae81a39b7f521bb2fc3b"
 
-entcore-toolkit@^1.0.0:
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/entcore-toolkit/-/entcore-toolkit-1.2.0.tgz#01ca517b0193db7917e6fcfe0d3cc7ff0756fb7f"
-  integrity sha512-xyZBu6lQMLKfTiZIR3bkEgp58NwTR7NO4kqUOpeMk7BFvHUXUMGEfj0y/61S0Nv4RD3wVzabe6aXcV3P0A+UiQ==
-  dependencies:
-    axios "^0.15.2"
-    core-js "2.4.1"
-    lodash "^4.17.1"
-    merge2 "^1.0.3"
-    typescript "2.1.1"
+"entcore-toolkit@npm:@edifice.io/toolkit@dev":
+  version "2.0.0-dev.7"
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/toolkit/-/toolkit-2.0.0-dev.7.tgz#8b9052332be4f77d237ee607f9d4c1e3bb6825dd"
+  integrity sha512-hBl1PJ8RGHch7K3+ZpSK8zNlCNcs1fOoOFvYZ/ylQwFXRivIjLkoNnqABAchHZSrjWLTXz0FgIJ99Rl1e3uNmw==
 
-entcore-toolkit@dev:
-  version "2.0.0-dev.4"
-  resolved "https://registry.yarnpkg.com/entcore-toolkit/-/entcore-toolkit-2.0.0-dev.4.tgz#fa5b554e59cd73a697787b57cf76e358a65a6a01"
-  integrity sha512-1kH7/sdXItg507RwVJFZ3BZHZ9z5i8l6ZeFCgOOSCuXHlPvDeRhJ87+Pp2314E+Orj/bTCmMrkEar9sQUyIBLA==
-
-entcore@dev:
-  version "4.8.19-dev.202609031552"
-  resolved "https://registry.yarnpkg.com/entcore/-/entcore-4.8.19-dev.202609031552.tgz#a677c8c6af32297a9225e431194704027443d241"
-  integrity sha512-HHWeF5RUm4LvBqazPKMYmJRu4faP1W94GoW7zVK/eUO4DfbbcYQzWkllBTXp2GRAwvNiPj16sLiZMvUzaRtC/A==
+"entcore@npm:@edifice.io/infra-front@dev":
+  version "4.8.23-dev.202612151033"
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/infra-front/-/infra-front-4.8.23-dev.202612151033.tgz#490e30c8b15d48a8b411beac155c1df5f8ebe3ec"
+  integrity sha512-vLyUhF4zAka4jqeGqEMKcI0BluIGFQJphxjq6HSmROW1F3cJiHzT57aH+xtQbGvOIMh07PpJef4Xjdl5VMB5Og==
   dependencies:
     angular "1.8.3"
     angular-route "1.8.3"
@@ -2620,7 +2609,7 @@ entcore@dev:
     conventional-changelog "3.0.6"
     conventional-changelog-cli "2.0.12"
     core-js "^2.4.1"
-    entcore-toolkit "^1.0.0"
+    entcore-toolkit "npm:@edifice.io/toolkit@dev"
     gulp "^4.0.2"
     gulp-rename "^2.0.0"
     gulp-watch "^5.0.1"
@@ -5589,7 +5578,7 @@ lodash.templatesettings@^4.0.0:
   dependencies:
     lodash._reinterpolate "^3.0.0"
 
-lodash@^4.17.1, lodash@^4.17.10, lodash@^4.17.14, lodash@^4.17.15, lodash@^4.17.19, lodash@^4.17.4, lodash@^4.2.1:
+lodash@^4.17.10, lodash@^4.17.14, lodash@^4.17.15, lodash@^4.17.19, lodash@^4.17.4, lodash@^4.2.1:
   version "4.18.1"
   resolved "https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz"
   integrity sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==
@@ -5836,7 +5825,7 @@ merge-stream@^1.0.1:
   dependencies:
     readable-stream "^2.0.1"
 
-merge2@^1.0.2, merge2@^1.0.3, merge2@^1.1.0:
+merge2@^1.0.2, merge2@^1.1.0:
   version "1.4.1"
   resolved "https://registry.yarnpkg.com/merge2/-/merge2-1.4.1.tgz#4368892f885e907455a6fd7dc55c0c9d404990ae"
   integrity sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==
@@ -8630,11 +8619,6 @@ typedarray@^0.0.6:
   version "0.0.6"
   resolved "https://registry.npmjs.org/typedarray/-/typedarray-0.0.6.tgz"
   integrity sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==
-
-typescript@2.1.1:
-  version "2.1.1"
-  resolved "https://registry.yarnpkg.com/typescript/-/typescript-2.1.1.tgz#41c2b64472f529331b2055c0424862b44ce58d42"
-  integrity sha512-BUQIyoprrW/20drNowXsbbxnCpMhmcXwJW1FpvabWa5U4pXMRNDF3Bj4TPYmhNNkIXqmWmBa02e/8O24Z6UVMA==
 
 typescript@2.4.1:
   version "2.4.1"
