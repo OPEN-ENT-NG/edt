@@ -43,7 +43,7 @@
   "scripts": {
     "coverage": "./node_modules/.bin/jest --config jest.config.js --forceExit --coverage",
     "clean": "rm -rf build && rm -rf src/main/resources/public/dist && rm -rf coverage && rm -rf src/main/resources/public/js && rm -rf node_modules",
-    "test": "npm run clean && npm run coverage",
+    "test": "npm run coverage",
     "build": "NODE_OPTIONS=--openssl-legacy-provider node node_modules/gulp/bin/gulp.js build",
     "watch:ts": "NODE_OPTIONS=--openssl-legacy-provider node node_modules/gulp/bin/gulp.js watch-dev",
     "build:sass": "sass --load-path=node_modules/ --no-source-map src/main/resources/public/sass/index.scss src/main/resources/public/css/edt.css",
