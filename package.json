@@ -24,7 +24,7 @@
     "browser-sync": "^3.0.2",
     "concurrently": "^9.0.0",
     "entcore-css-lib": "npm:ode-csslib@4.0.12",
-    "sass": "^1.49.9",
+    "sass": "1.99.0",
     "gulp": "4.0.2",
     "gulp-clean": "0.4.0",
     "gulp-concat": "^2.6.1",
