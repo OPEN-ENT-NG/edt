@@ -5,17 +5,20 @@ on: [push]
 jobs:
   build-node-test:
     runs-on: ubuntu-latest
+    timeout-minutes: 9
 
     container:
-      image: opendigitaleducation/node:10-alpine
-      options: --user root -v ${{ github.workspace }}:/home/node/:rw
+      image: opendigitaleducation/node:16-alpine-pnpm
+      options: --user root
 
     steps:
       - uses: actions/checkout@v1
-      - name: Run npm install
-        run: npm install
+      - name: Run yarn install
+        run: yarn install --ignore-engines
       - name: Run build node with Gulp
         run: node_modules/gulp/bin/gulp.js build
+      - name: Check that the views were generated
+        run: test -d src/main/resources/view
       - name: Run test
         run: npm test
 
